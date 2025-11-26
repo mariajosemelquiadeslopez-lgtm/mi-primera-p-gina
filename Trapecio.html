@@ -1,0 +1,124 @@
+<html>
+<head>
+    <title>AREA DE TRAPECIO</title>
+</head>
+<body>
+
+
+    <font face="Arial Rounded MT Bold">
+        <font color="gray">
+        <font size="2">
+        <center>
+        
+    <center>
+
+<div style="width:100%">
+    <img src="enca.jpg" width="80%"  >
+    <p style="font-family: Constantia, serif; font-size:17px;  </p>
+    <img src="enca.jpg" width="100%">
+</div>
+
+            <h1>COLEGIO DE ESTUDIOS CIENTIFICOS Y TECNOLOGICOS DEL ESTADO DE MEXICO</h1>
+            <h1>CREADO POR MAOO</h1>
+            <h1>Fecha: 25/11/2025</h1>
+        </center>
+        </font>
+    </font>
+
+    <script>
+        function AreaT() {
+            var n1 = parseFloat(document.MyForm.txtNumero1.value);
+            var n2 = parseFloat(document.MyForm.txtNumero2.value);
+            var n3 = parseFloat(document.MyForm.txtNumero3.value);
+            var area = ((n1 + n2) * n3) / 2; 
+            document.MyForm.txtResultado.value = area;
+        }
+
+        function Limpiar() {
+            document.MyForm.txtNumero1.value = '';
+            document.MyForm.txtNumero2.value = '';
+            document.MyForm.txtNumero3.value = '';
+            document.MyForm.txtResultado.value = '';
+        }
+
+        function cerrar() {
+            window.close();
+        }
+    </script>
+
+    <center>
+        <table width="1000" border="1">
+            <form name="MyForm">
+                <tr>
+                    <td width="200"><label>Dame la Base Mayor:</label></td>
+                    <td width="200"><input type="text" name="txtNumero1"></td>
+                    <td width="200" rowspan="4"><img src="trapeciooo.jpg"></td>
+                </tr>
+                <tr>
+                    <td><label>Dame la Base Menor:</label></td>
+                    <td><input type="text" name="txtNumero2"></td>
+                </tr>
+                <tr>
+                    <td><label>Dame la Altura:</label></td>
+                    <td><input type="text" name="txtNumero3"></td>
+                </tr>
+                <tr>
+                    <td><label>Mostrar Resultado:</label></td>
+                    <td><input type="text" name="txtResultado" readonly></td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="button" value="Calcular" onclick="AreaT()"><img src="calculate.png">
+                        <input type="button" value="Limpiar" onclick="Limpiar()"><img src="limpiar.png">
+                        <input type="button" value="Cerrar" onclick="cerrar()"><img src="cerrar.png">
+                    </td>
+                </tr>
+</form>
+        
+</table> 
+<footer>
+    <div style="background-color: #8193e7; color: #ff1d1d  ; padding: 5%; text-align: center;">
+      <p>Sigueme en las redes sociales para mas informacion:</p>
+      <div class="social-links">
+        <a href="facebook.png" target="_blank" aria-label="facebook">
+            <img src="facebook.png" alt="facebook" class="social.icon">
+        </a>
+        <a href="instagram.png" target="_blank" aria-label="instagram">
+            <img src="instagram.png" alt="instagram" class="social.icon">
+        </a>
+        <a href="tiktok.png" target="_blank" aria-label="tiktok">
+            <img src="tiktok.png" alt="tiktok" class="social.icon">
+        </a>
+
+        <p>Elaborado por MAOO  Grupo:304</p>
+        <p>Abrir con microsoft adge</p>
+        <p>Fecha de elaboracion: 25/11/2025</p>
+      </div>
+    </div>
+  </footer>
+
+  <style>
+    .social-link{
+      margin: 10px 0;
+    }
+
+    .social-link{
+      width: 30px;
+      height: 30px;
+      margin: 0 10px;
+      vertical-align: middle;
+      transition: transform 0.3s ease;
+    }
+
+    .social-icon:hover{
+      transform: scale(1.1);
+    }
+
+    a {
+      text-decoration: none;
+      color: #4d44ebee;
+    }
+  </style>
+</center>
+</body>
+</html>
